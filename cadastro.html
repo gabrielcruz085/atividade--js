@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>Criar Conta</h2>
+        
+        <form id="register-form">
+            <div class="input-group">
+                <label for="reg-email">E-mail / Usuário</label>
+                <input type="text" id="reg-email" required autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="reg-password">Senha</label>
+                <input type="password" id="reg-password" required>
+            </div>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+
+        <div class="footer-links">
+            <p>Já possui conta? <a href="login.html">Faça login</a></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('register-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Cadastro realizado com sucesso!');
+            window.location.href = 'login.html'; 
+        });
+    </script>
+</body>
+</html>

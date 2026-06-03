@@ -1,0 +1,5 @@
+[
+    { "titulo": "Card do Servidor 1", "conteudo": "Dados carregados remotamente via Fetch API." },
+    { "titulo": "Card do Servidor 2", "conteudo": "Outro bloco de conteúdo vindo do arquivo JSON." },
+    { "titulo": "Card do Servidor 3", "conteudo": "Mais uma informação renderizada dinamicamente." }
+]
